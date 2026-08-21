@@ -1,0 +1,16 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Temporary files created by the script
+temp_processed_image.png
+
+# Ignore personal documents and test images
+*.png
+*.jpg
+*.jpeg
